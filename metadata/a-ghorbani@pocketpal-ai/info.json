@@ -3,10 +3,10 @@
   "repo": "pocketpal-ai",
   "packageName": "com.pocketpalai",
   "appName": "PocketPal",
-  "versionName": "1.24.0",
-  "versionCode": "161",
+  "versionName": "1.25.1",
+  "versionCode": "163",
   "icon": "metadata/a-ghorbani@pocketpal-ai/icon.png?r=6bccff15",
-  "sourceTag": "v1.24.0",
+  "sourceTag": "v1.25.1",
   "sourceApk": "app-prod-release.apk",
-  "generatedAt": "2026-11-17T10:55:51Z"
+  "generatedAt": "2026-12-02T09:53:05Z"
 }
