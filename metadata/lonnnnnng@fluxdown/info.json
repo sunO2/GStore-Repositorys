@@ -3,10 +3,10 @@
   "repo": "fluxdown",
   "packageName": "dev.fluxdown.mobile",
   "appName": "FluxDown",
-  "versionName": "1.0.32",
-  "versionCode": "2034",
+  "versionName": "1.0.33",
+  "versionCode": "2035",
   "icon": "metadata/lonnnnnng@fluxdown/icon.png?r=666debc3",
-  "sourceTag": "v1.0.32",
-  "sourceApk": "FluxDown-1.0.32-android-release.apk",
-  "generatedAt": "2026-11-29T08:43:06Z"
+  "sourceTag": "v1.0.33",
+  "sourceApk": "FluxDown-1.0.33-android-release.apk",
+  "generatedAt": "2026-12-03T02:34:56Z"
 }
