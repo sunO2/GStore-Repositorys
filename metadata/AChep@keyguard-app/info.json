@@ -3,10 +3,10 @@
   "repo": "keyguard-app",
   "packageName": "com.artemchep.keyguard",
   "appName": "Keyguard",
-  "versionName": "3.12.0",
-  "versionCode": "130240206",
+  "versionName": "3.13.0",
+  "versionCode": "130240210",
   "icon": "metadata/AChep@keyguard-app/icon.png?r=955b8f21",
-  "sourceTag": "r20261204",
+  "sourceTag": "r20261208",
   "sourceApk": "androidApp-none-release.apk",
-  "generatedAt": "2026-12-04T13:11:49Z"
+  "generatedAt": "2026-12-08T07:12:09Z"
 }

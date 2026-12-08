@@ -3,10 +3,10 @@
   "repo": "rustdesk",
   "packageName": "com.carriez.flutter_hbb",
   "appName": "RustDesk",
-  "versionName": "1.5.3",
-  "versionCode": "2071",
+  "versionName": "1.5.4",
+  "versionCode": "2072",
   "icon": "metadata/rustdesk@rustdesk/icon.png?r=be61a945",
-  "sourceTag": "1.5.3",
-  "sourceApk": "rustdesk-1.5.3-aarch64-signed.apk",
-  "generatedAt": "2026-11-09T09:43:52Z"
+  "sourceTag": "1.5.4",
+  "sourceApk": "rustdesk-1.5.4-aarch64-signed.apk",
+  "generatedAt": "2026-12-05T04:25:33Z"
 }
