@@ -3,10 +3,10 @@
   "repo": "universal-installer",
   "packageName": "app.pwhs.universalinstaller",
   "appName": "Universal Installer",
-  "versionName": "2.1.0",
-  "versionCode": "51",
+  "versionName": "2.2.1",
+  "versionCode": "53",
   "icon": "metadata/pass-with-high-score@universal-installer/icon.png?r=53897926",
-  "sourceTag": "v2.1.0",
+  "sourceTag": "v2.2.1",
   "sourceApk": "app-release.apk",
-  "generatedAt": "2026-11-29T13:12:29Z"
+  "generatedAt": "2026-12-13T07:14:31Z"
 }
