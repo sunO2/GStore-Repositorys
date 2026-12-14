@@ -3,10 +3,10 @@
   "repo": "go-music-dl",
   "packageName": "com.musicdl.app.util",
   "appName": "MusicDL",
-  "versionName": "1.0.0.470",
-  "versionCode": "470",
+  "versionName": "1.0.0.488",
+  "versionCode": "488",
   "icon": "metadata/guohuiyuan@go-music-dl/icon.png?r=c1a15bdf",
-  "sourceTag": "v1.1.9",
+  "sourceTag": "v1.1.10",
   "sourceApk": "music-dl.apk",
-  "generatedAt": "2026-12-05T15:34:44Z"
+  "generatedAt": "2026-12-14T02:20:14Z"
 }
