@@ -3,10 +3,10 @@
   "repo": "nextplayer",
   "packageName": "dev.anilbeesetti.nextplayer",
   "appName": "Next Player",
-  "versionName": "0.21.0",
-  "versionCode": "78",
+  "versionName": "0.22.0",
+  "versionCode": "79",
   "icon": "metadata/anilbeesetti@nextplayer/icon.png?r=55429dae",
-  "sourceTag": "v0.21.0",
-  "sourceApk": "nextplayer-v0.21.0-arm64-v8a.apk",
-  "generatedAt": "2026-11-14T16:03:53Z"
+  "sourceTag": "v0.22.0",
+  "sourceApk": "nextplayer-v0.22.0-arm64-v8a.apk",
+  "generatedAt": "2026-12-17T14:59:21Z"
 }
