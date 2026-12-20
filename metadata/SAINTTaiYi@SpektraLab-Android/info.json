@@ -3,10 +3,10 @@
   "repo": "SpektraLab-Android",
   "packageName": "app.spektralab",
   "appName": "SpektraLab",
-  "versionName": "1.7.8gk",
-  "versionCode": "1118",
+  "versionName": "1.7.8gn",
+  "versionCode": "1121",
   "icon": "metadata/SAINTTaiYi@SpektraLab-Android/icon.png?r=5514a7cd",
-  "sourceTag": "v1.7.8gk",
-  "sourceApk": "SpektraLab-1.7.8gk-arm64-v8a.apk",
-  "generatedAt": "2026-12-15T13:09:01Z"
+  "sourceTag": "v1.7.8gn",
+  "sourceApk": "SpektraLab-1.7.8gn-arm64-v8a.apk",
+  "generatedAt": "2026-12-19T12:53:04Z"
 }

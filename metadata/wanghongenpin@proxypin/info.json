@@ -3,10 +3,10 @@
   "repo": "proxypin",
   "packageName": "com.network.proxy",
   "appName": "ProxyPin",
-  "versionName": "1.4.1",
-  "versionCode": "42",
+  "versionName": "1.4.2",
+  "versionCode": "44",
   "icon": "metadata/wanghongenpin@proxypin/icon.png?r=66e39004",
-  "sourceTag": "v1.4.1",
-  "sourceApk": "proxypin-android-1.4.1.apk",
-  "generatedAt": "2026-11-25T20:00:36Z"
+  "sourceTag": "v1.4.2",
+  "sourceApk": "proxypin-android-1.4.2.apk",
+  "generatedAt": "2026-12-12T19:30:06Z"
 }
