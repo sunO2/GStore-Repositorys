@@ -3,10 +3,10 @@
   "repo": "Shizuku-Next",
   "packageName": "moe.shizuku.privileged.api",
   "appName": "Shizuku-Next",
-  "versionName": "14.0.47-next",
-  "versionCode": "2329",
+  "versionName": "14.0.48-next",
+  "versionCode": "2445",
   "icon": "metadata/rushiranpise@Shizuku-Next/icon.png?r=7d13f6e2",
-  "sourceTag": "v14.0.47-next",
+  "sourceTag": "v14.0.48-next",
   "sourceApk": "shizuku-next.apk",
-  "generatedAt": "2026-12-20T01:29:40Z"
+  "generatedAt": "2026-12-29T05:29:57Z"
 }
